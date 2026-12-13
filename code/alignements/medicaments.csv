@@ -1,0 +1,8 @@
+mot_cle,libelle,frequence,concept_id,concept_name,commentaire
+furosemide,Furosémide (diurétique),511,956874,furosemide,
+potassium chloride,Chlorure de potassium,813,19049105,potassium chloride,
+calcium gluconate,Gluconate de calcium,272,19037038,calcium gluconate,
+sodium bicarbonate,Bicarbonate de sodium,46,939506,sodium bicarbonate,
+vancomycin,Vancomycine (néphrotoxique),291,1707687,vancomycin,
+ketorolac,"Kétorolac (AINS, néphrotoxique)",46,1136980,ketorolac,
+ibuprofen,"Ibuprofène (AINS, néphrotoxique)",26,1177480,ibuprofen,

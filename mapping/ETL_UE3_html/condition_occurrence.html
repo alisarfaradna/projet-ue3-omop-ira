@@ -1,0 +1,111 @@
+<h2>Table name: condition_occurrence</h2>
+
+<h3>Reading from diagnoses_icd.csv</h3>
+
+<img src="html_files/image3.png" alt="Field mapping">
+
+<table>
+	<tr>
+		<th>Destination Field</th>
+		<th>Source field</th>
+		<th>Logic</th>
+		<th>Comment field</th>
+	</tr>
+	<tr>
+		<td>condition_occurrence_id</td>
+		<td></td>
+		<td></td>
+		<td>Pas d'identifiant unique dans la source : numéro généré automatiquement (1, 2, 3…)</td>
+	</tr>
+	<tr>
+		<td>person_id</td>
+		<td>subject_id</td>
+		<td>Valeur reprise telle quelle</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>condition_concept_id</td>
+		<td>icd_code</td>
+		<td>Concept standard SNOMED, obtenu par la relation « Maps to » dans Athena. Uniquement pour les codes choisis pour l'alignement (IRA et codes liés), sinon 0</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>condition_start_date</td>
+		<td>hadm_id</td>
+		<td>Pas de date dans diagnoses_icd : on prend la date d'admission du séjour (admittime dans admissions, via hadm_id)</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>condition_start_datetime</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>condition_end_date</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>condition_end_datetime</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>condition_type_concept_id</td>
+		<td></td>
+		<td></td>
+		<td>32817 (EHR)</td>
+	</tr>
+	<tr>
+		<td>condition_status_concept_id</td>
+		<td>seq_num</td>
+		<td>seq_num = 1 → 32902 (diagnostic principal), sinon → 32908 (diagnostic secondaire)</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>stop_reason</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>provider_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>visit_occurrence_id</td>
+		<td>hadm_id</td>
+		<td>Valeur reprise telle quelle (lien avec le séjour)</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>visit_detail_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>condition_source_value</td>
+		<td>icd_code</td>
+		<td>Code CIM repris tel quel</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>condition_source_concept_id</td>
+		<td>icd_code<br>icd_version</td>
+		<td>Concept du code source dans Athena (vocabulaire ICD9CM ou ICD10CM selon icd_version). Les codes MIMIC n'ont pas de point (5849), il faut le rajouter (584.9) pour les retrouver<br>Indique quel vocabulaire utiliser : 9 → ICD9CM, 10 → ICD10CM</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>condition_status_source_value</td>
+		<td>seq_num</td>
+		<td>Valeur reprise telle quelle</td>
+		<td></td>
+	</tr>
+</table>
+

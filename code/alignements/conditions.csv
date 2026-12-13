@@ -1,0 +1,13 @@
+icd_code,icd_version,code_athena,libelle_source,frequence,concept_id_source,concept_id,concept_name,vocabulaire_cible,commentaire
+N179,10,N17.9,"Acute kidney failure, unspecified",31,35209273,197320,Acute kidney injury,SNOMED,
+5849,9,584.9,"Acute kidney failure, unspecified",25,44826731,197320,Acute kidney injury,SNOMED,
+5845,9,584.5,Acute kidney failure with lesion of tubular necrosis,8,44833659,197320,Acute kidney injury,SNOMED,
+N170,10,N17.0,Acute kidney failure with tubular necrosis,6,45558139,45757466,Acute renal failure due to tubular necrosis,SNOMED,
+40390,9,403.90,"Hypertensive chronic kidney disease, unspecified, with chronic kidney disease stage I through stage IV, or unspecified",27,44835923,44784439,Benign hypertensive renal disease with renal failure,SNOMED,
+I129,10,I12.9,"Hypertensive chronic kidney disease with stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease",19,35207672,44782429,Chronic kidney disease due to hypertension,SNOMED,
+5853,9,585.3,"Chronic kidney disease, Stage III (moderate)",16,44827888,443597,Chronic kidney disease stage 3,SNOMED,
+5859,9,585.9,"Chronic kidney disease, unspecified",14,44836035,46271022,Chronic kidney disease,SNOMED,
+N183,10,N18.3,"Chronic kidney disease, stage 3 (moderate)",13,35209276,443597,Chronic kidney disease stage 3,SNOMED,
+N186,10,N18.6,End stage renal disease,12,45548653,193782,End-stage renal disease,SNOMED,
+Z992,10,Z99.2,Dependence on renal dialysis,11,35225436,4019967,Dependence on renal dialysis,SNOMED,
+N189,10,N18.9,"Chronic kidney disease, unspecified",8,35209279,46271022,Chronic kidney disease,SNOMED,

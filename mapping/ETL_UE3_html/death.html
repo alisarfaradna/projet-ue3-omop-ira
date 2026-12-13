@@ -1,0 +1,57 @@
+<h2>Table name: death</h2>
+
+<h3>Reading from patients.csv</h3>
+
+<img src="html_files/image6.png" alt="Field mapping">
+
+<table>
+	<tr>
+		<th>Destination Field</th>
+		<th>Source field</th>
+		<th>Logic</th>
+		<th>Comment field</th>
+	</tr>
+	<tr>
+		<td>person_id</td>
+		<td>subject_id</td>
+		<td>Valeur reprise telle quelle</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>death_date</td>
+		<td>dod</td>
+		<td>Date de décès reprise telle quelle. On ne garde que les patients dont dod n'est pas vide (31 patients sur 100)</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>death_datetime</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>death_type_concept_id</td>
+		<td></td>
+		<td></td>
+		<td>32817 (EHR) : la date de décès vient du dossier hospitalier</td>
+	</tr>
+	<tr>
+		<td>cause_concept_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>cause_source_value</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>cause_source_concept_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+</table>
+

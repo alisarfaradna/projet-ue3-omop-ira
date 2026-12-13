@@ -1,0 +1,153 @@
+<h2>Table name: measurement</h2>
+
+<h3>Reading from labevents.csv</h3>
+
+<img src="html_files/image5.png" alt="Field mapping">
+
+<table>
+	<tr>
+		<th>Destination Field</th>
+		<th>Source field</th>
+		<th>Logic</th>
+		<th>Comment field</th>
+	</tr>
+	<tr>
+		<td>measurement_id</td>
+		<td>labevent_id</td>
+		<td>Valeur reprise telle quelle (identifiant unique de chaque résultat)</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>person_id</td>
+		<td>subject_id</td>
+		<td>Valeur reprise telle quelle</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>measurement_concept_id</td>
+		<td>itemid</td>
+		<td>Concept LOINC standard trouvé dans Athena, pour les 9 analyses du bilan rénal choisies. Les autres → 0</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>measurement_date</td>
+		<td>charttime</td>
+		<td>Partie date de charttime (moment du prélèvement)</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>measurement_datetime</td>
+		<td>charttime</td>
+		<td>Valeur reprise telle quelle</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>measurement_time</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>measurement_type_concept_id</td>
+		<td></td>
+		<td></td>
+		<td>32856 (Lab) : résultat de laboratoire</td>
+	</tr>
+	<tr>
+		<td>operator_concept_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>value_as_number</td>
+		<td>valuenum</td>
+		<td>Valeur numérique reprise telle quelle. Vide dans 12 % des cas (résultat en texte uniquement)</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>value_as_concept_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>unit_concept_id</td>
+		<td>valueuom</td>
+		<td>Unité convertie en concept UCUM. Par exemple mg/dL → 8840, mEq/L → 9557 (à vérifier dans Athena)</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>range_low</td>
+		<td>ref_range_lower</td>
+		<td>Valeur reprise telle quelle</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>range_high</td>
+		<td>ref_range_upper</td>
+		<td>Valeur reprise telle quelle</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>provider_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>visit_occurrence_id</td>
+		<td>hadm_id</td>
+		<td>Valeur reprise telle quelle. Vide pour 26 % des lignes (examens faits hors hospitalisation) : on garde ces lignes avec une visite vide</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>visit_detail_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>measurement_source_value</td>
+		<td>itemid</td>
+		<td>Valeur reprise telle quelle</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>measurement_source_concept_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>unit_source_value</td>
+		<td>valueuom</td>
+		<td>Unité reprise telle quelle</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>unit_source_concept_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>value_source_value</td>
+		<td>value</td>
+		<td>Valeur reprise telle quelle, y compris les résultats en texte</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>measurement_event_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>meas_event_field_concept_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+</table>
+

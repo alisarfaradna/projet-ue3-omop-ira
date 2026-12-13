@@ -1,0 +1,153 @@
+<h2>Table name: drug_exposure</h2>
+
+<h3>Reading from prescriptions.csv</h3>
+
+<img src="html_files/image4.png" alt="Field mapping">
+
+<table>
+	<tr>
+		<th>Destination Field</th>
+		<th>Source field</th>
+		<th>Logic</th>
+		<th>Comment field</th>
+	</tr>
+	<tr>
+		<td>drug_exposure_id</td>
+		<td></td>
+		<td></td>
+		<td>Numéro généré automatiquement : pharmacy_id n'est pas unique (15 225 valeurs pour 18 087 lignes)</td>
+	</tr>
+	<tr>
+		<td>person_id</td>
+		<td>subject_id</td>
+		<td>Valeur reprise telle quelle</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>drug_concept_id</td>
+		<td>drug</td>
+		<td>Si le nom contient une des 7 molécules choisies (furosémide, chlorure de potassium, gluconate de calcium, bicarbonate de sodium, vancomycine, kétorolac, ibuprofène) → concept RxNorm « Ingredient » trouvé dans Athena. Sinon → 0</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>drug_exposure_start_date</td>
+		<td>starttime</td>
+		<td>Partie date de starttime</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>drug_exposure_start_datetime</td>
+		<td>starttime</td>
+		<td>Valeur reprise telle quelle</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>drug_exposure_end_date</td>
+		<td>stoptime</td>
+		<td>Partie date de stoptime. Si stoptime est vide (très rare), on met la date de début, car le champ est obligatoire</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>drug_exposure_end_datetime</td>
+		<td>stoptime</td>
+		<td>Valeur reprise telle quelle</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>verbatim_end_date</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>drug_type_concept_id</td>
+		<td></td>
+		<td></td>
+		<td>32838 (EHR prescription)</td>
+	</tr>
+	<tr>
+		<td>stop_reason</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>refills</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>quantity</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>days_supply</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>sig</td>
+		<td>dose_val_rx<br>dose_unit_rx</td>
+		<td>Dose + unité en texte (ex. « 40 mg »), car dose_val_rx est du texte, parfois une fourchette (« 1-2 »)<br>Dose + unité en texte (ex. « 40 mg »), car dose_val_rx est du texte, parfois une fourchette (« 1-2 »)</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>route_concept_id</td>
+		<td>route</td>
+		<td>IV → 4171047 (Intravenous), PO et PO/NG → 4132161 (Oral). Autres → 0. À vérifier dans Athena</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>lot_number</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>provider_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>visit_occurrence_id</td>
+		<td>hadm_id</td>
+		<td>Valeur reprise telle quelle (lien avec le séjour)</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>visit_detail_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>drug_source_value</td>
+		<td>drug</td>
+		<td>Nom du médicament repris tel quel</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>drug_source_concept_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>route_source_value</td>
+		<td>route</td>
+		<td>Voie reprise telle quelle</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>dose_unit_source_value</td>
+		<td>dose_unit_rx</td>
+		<td>Unité de dose reprise telle quelle</td>
+		<td></td>
+	</tr>
+</table>
+

@@ -1,0 +1,123 @@
+<h2>Table name: person</h2>
+
+<h3>Reading from patients.csv</h3>
+
+<img src="html_files/image1.png" alt="Field mapping">
+
+<table>
+	<tr>
+		<th>Destination Field</th>
+		<th>Source field</th>
+		<th>Logic</th>
+		<th>Comment field</th>
+	</tr>
+	<tr>
+		<td>person_id</td>
+		<td>subject_id</td>
+		<td>Copie directe de l'identifiant (déjà pseudonymisé dans MIMIC)</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>gender_concept_id</td>
+		<td>gender</td>
+		<td>M → 8507 (MALE), F → 8532 (FEMALE)</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>year_of_birth</td>
+		<td>anchor_age<br>anchor_year</td>
+		<td>year_of_birth = anchor_year − anchor_age<br>year_of_birth = anchor_year − anchor_age</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>month_of_birth</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>day_of_birth</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>birth_datetime</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>race_concept_id</td>
+		<td></td>
+		<td></td>
+		<td>Pas de race dans patients (elle est dans admissions) : 0 (non renseigné)</td>
+	</tr>
+	<tr>
+		<td>ethnicity_concept_id</td>
+		<td></td>
+		<td></td>
+		<td>Non disponible dans MIMIC : 0</td>
+	</tr>
+	<tr>
+		<td>location_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>provider_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>care_site_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>person_source_value</td>
+		<td>subject_id</td>
+		<td>Copie directe, garde l'identifiant source</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>gender_source_value</td>
+		<td>gender</td>
+		<td>Copie directe</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>gender_source_concept_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>race_source_value</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>race_source_concept_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>ethnicity_source_value</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>ethnicity_source_concept_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+</table>
+

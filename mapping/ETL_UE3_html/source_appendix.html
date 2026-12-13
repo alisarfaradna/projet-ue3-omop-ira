@@ -1,0 +1,505 @@
+<h1>Appendix: source tables</h1>
+
+<h3>Table: admissions.csv</h3>
+
+<table>
+	<tr>
+		<th>Field</th>
+		<th>Type</th>
+		<th>Most freq. value</th>
+		<th>Comment</th>
+	</tr>
+	<tr>
+		<td>subject_id</td>
+		<td>INT</td>
+		<td>10014354</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>hadm_id</td>
+		<td>INT</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>admittime</td>
+		<td>VARCHAR</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>dischtime</td>
+		<td>VARCHAR</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>deathtime</td>
+		<td>VARCHAR</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>admission_type</td>
+		<td>VARCHAR</td>
+		<td>EW EMER.</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>admit_provider_id</td>
+		<td>VARCHAR</td>
+		<td>P41R5N</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>admission_location</td>
+		<td>VARCHAR</td>
+		<td>EMERGENCY ROOM</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>discharge_location</td>
+		<td>VARCHAR</td>
+		<td>HOME HEALTH CARE</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>insurance</td>
+		<td>VARCHAR</td>
+		<td>Other</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>language</td>
+		<td>VARCHAR</td>
+		<td>ENGLISH</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>marital_status</td>
+		<td>VARCHAR</td>
+		<td>SINGLE</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>race</td>
+		<td>VARCHAR</td>
+		<td>WHITE</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>edregtime</td>
+		<td>VARCHAR</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>edouttime</td>
+		<td>VARCHAR</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>hospital_expire_flag</td>
+		<td>INT</td>
+		<td>0</td>
+		<td></td>
+	</tr>
+</table>
+
+<h3>Table: d_icd_diagnoses.csv</h3>
+
+<table>
+	<tr>
+		<th>Field</th>
+		<th>Type</th>
+		<th>Most freq. value</th>
+		<th>Comment</th>
+	</tr>
+	<tr>
+		<td>icd_code</td>
+		<td>VARCHAR</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>icd_version</td>
+		<td>INT</td>
+		<td>10</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>long_title</td>
+		<td>VARCHAR</td>
+		<td></td>
+		<td></td>
+	</tr>
+</table>
+
+<h3>Table: d_labitems.csv</h3>
+
+<table>
+	<tr>
+		<th>Field</th>
+		<th>Type</th>
+		<th>Most freq. value</th>
+		<th>Comment</th>
+	</tr>
+	<tr>
+		<td>itemid</td>
+		<td>INT</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>label</td>
+		<td>VARCHAR</td>
+		<td>Delete</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>fluid</td>
+		<td>VARCHAR</td>
+		<td>Blood</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>category</td>
+		<td>VARCHAR</td>
+		<td>Hematology</td>
+		<td></td>
+	</tr>
+</table>
+
+<h3>Table: diagnoses_icd.csv</h3>
+
+<table>
+	<tr>
+		<th>Field</th>
+		<th>Type</th>
+		<th>Most freq. value</th>
+		<th>Comment</th>
+	</tr>
+	<tr>
+		<td>subject_id</td>
+		<td>INT</td>
+		<td>10014354</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>hadm_id</td>
+		<td>INT</td>
+		<td>29757856</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>seq_num</td>
+		<td>INT</td>
+		<td>1</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>icd_code</td>
+		<td>VARCHAR</td>
+		<td>4019</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>icd_version</td>
+		<td>INT</td>
+		<td>10</td>
+		<td></td>
+	</tr>
+</table>
+
+<h3>Table: labevents.csv</h3>
+
+<table>
+	<tr>
+		<th>Field</th>
+		<th>Type</th>
+		<th>Most freq. value</th>
+		<th>Comment</th>
+	</tr>
+	<tr>
+		<td>labevent_id</td>
+		<td>INT</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>subject_id</td>
+		<td>INT</td>
+		<td>10035631</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>hadm_id</td>
+		<td>INT</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>specimen_id</td>
+		<td>INT</td>
+		<td>36129047</td>
+		<td>Hors périmètre de la question clinique</td>
+	</tr>
+	<tr>
+		<td>itemid</td>
+		<td>INT</td>
+		<td>50971</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>order_provider_id</td>
+		<td>VARCHAR</td>
+		<td></td>
+		<td>Hors périmètre de la question clinique</td>
+	</tr>
+	<tr>
+		<td>charttime</td>
+		<td>VARCHAR</td>
+		<td>2201-03-01 09:29:00</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>storetime</td>
+		<td>VARCHAR</td>
+		<td></td>
+		<td>Hors périmètre de la question clinique</td>
+	</tr>
+	<tr>
+		<td>value</td>
+		<td>VARCHAR</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>valuenum</td>
+		<td>REAL</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>valueuom</td>
+		<td>VARCHAR</td>
+		<td>mg/dL</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>ref_range_lower</td>
+		<td>REAL</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>ref_range_upper</td>
+		<td>REAL</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>flag</td>
+		<td>VARCHAR</td>
+		<td></td>
+		<td>Non chargé : déductible de la valeur et des bornes normales</td>
+	</tr>
+	<tr>
+		<td>priority</td>
+		<td>VARCHAR</td>
+		<td>STAT</td>
+		<td>Hors périmètre de la question clinique</td>
+	</tr>
+	<tr>
+		<td>comments</td>
+		<td>VARCHAR</td>
+		<td></td>
+		<td>Texte libre non chargé : risque de données identifiantes, nécessiterait une désidentification</td>
+	</tr>
+</table>
+
+<h3>Table: patients.csv</h3>
+
+<table>
+	<tr>
+		<th>Field</th>
+		<th>Type</th>
+		<th>Most freq. value</th>
+		<th>Comment</th>
+	</tr>
+	<tr>
+		<td>subject_id</td>
+		<td>INT</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>gender</td>
+		<td>VARCHAR</td>
+		<td>M</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>anchor_age</td>
+		<td>INT</td>
+		<td>63</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>anchor_year</td>
+		<td>INT</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>anchor_year_group</td>
+		<td>VARCHAR</td>
+		<td>2014 - 2016</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>dod</td>
+		<td>VARCHAR</td>
+		<td></td>
+		<td></td>
+	</tr>
+</table>
+
+<h3>Table: prescriptions.csv</h3>
+
+<table>
+	<tr>
+		<th>Field</th>
+		<th>Type</th>
+		<th>Most freq. value</th>
+		<th>Comment</th>
+	</tr>
+	<tr>
+		<td>subject_id</td>
+		<td>INT</td>
+		<td>10014354</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>hadm_id</td>
+		<td>INT</td>
+		<td>23831430</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>pharmacy_id</td>
+		<td>INT</td>
+		<td></td>
+		<td>Identifiants internes de l'hôpital, hors périmètre</td>
+	</tr>
+	<tr>
+		<td>poe_id</td>
+		<td>VARCHAR</td>
+		<td></td>
+		<td>Identifiants internes de l'hôpital, hors périmètre</td>
+	</tr>
+	<tr>
+		<td>poe_seq</td>
+		<td>INT</td>
+		<td></td>
+		<td>Identifiants internes de l'hôpital, hors périmètre</td>
+	</tr>
+	<tr>
+		<td>order_provider_id</td>
+		<td>VARCHAR</td>
+		<td>P23H5V</td>
+		<td>Identifiants internes de l'hôpital, hors périmètre</td>
+	</tr>
+	<tr>
+		<td>starttime</td>
+		<td>VARCHAR</td>
+		<td>2125-02-27 18:00:00</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>stoptime</td>
+		<td>VARCHAR</td>
+		<td>2135-01-19 14:00:00</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>drug_type</td>
+		<td>VARCHAR</td>
+		<td>MAIN</td>
+		<td>Détails de conditionnement, hors périmètre de la question clinique</td>
+	</tr>
+	<tr>
+		<td>drug</td>
+		<td>VARCHAR</td>
+		<td>Insulin</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>formulary_drug_cd</td>
+		<td>VARCHAR</td>
+		<td>NACLFLUSH</td>
+		<td>Identifiants internes de l'hôpital, hors périmètre</td>
+	</tr>
+	<tr>
+		<td>gsn</td>
+		<td>VARCHAR</td>
+		<td></td>
+		<td>Identifiants internes de l'hôpital, hors périmètre</td>
+	</tr>
+	<tr>
+		<td>ndc</td>
+		<td>INT</td>
+		<td>0</td>
+		<td>Non utilisé pour l'alignement : un même médicament a plusieurs NDC (14 pour le furosémide). On aligne au niveau de la molécule, à partir du nom</td>
+	</tr>
+	<tr>
+		<td>prod_strength</td>
+		<td>VARCHAR</td>
+		<td>100 Units / mL - 10 mL Vial</td>
+		<td>Détails de conditionnement, hors périmètre de la question clinique</td>
+	</tr>
+	<tr>
+		<td>form_rx</td>
+		<td>VARCHAR</td>
+		<td></td>
+		<td>Détails de conditionnement, hors périmètre de la question clinique</td>
+	</tr>
+	<tr>
+		<td>dose_val_rx</td>
+		<td>VARCHAR</td>
+		<td>1</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>dose_unit_rx</td>
+		<td>VARCHAR</td>
+		<td>mg</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>form_val_disp</td>
+		<td>VARCHAR</td>
+		<td>1</td>
+		<td>Détails de conditionnement, hors périmètre de la question clinique</td>
+	</tr>
+	<tr>
+		<td>form_unit_disp</td>
+		<td>VARCHAR</td>
+		<td>TAB</td>
+		<td>Détails de conditionnement, hors périmètre de la question clinique</td>
+	</tr>
+	<tr>
+		<td>doses_per_24_hrs</td>
+		<td>INT</td>
+		<td></td>
+		<td>Détails de conditionnement, hors périmètre de la question clinique</td>
+	</tr>
+	<tr>
+		<td>route</td>
+		<td>VARCHAR</td>
+		<td>IV</td>
+		<td></td>
+	</tr>
+</table>
+

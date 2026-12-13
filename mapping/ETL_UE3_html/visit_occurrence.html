@@ -1,0 +1,117 @@
+<h2>Table name: visit_occurrence</h2>
+
+<h3>Reading from admissions.csv</h3>
+
+<img src="html_files/image2.png" alt="Field mapping">
+
+<table>
+	<tr>
+		<th>Destination Field</th>
+		<th>Source field</th>
+		<th>Logic</th>
+		<th>Comment field</th>
+	</tr>
+	<tr>
+		<td>visit_occurrence_id</td>
+		<td>hadm_id</td>
+		<td>Valeur reprise telle quelle (1 séjour = 1 visite)</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>person_id</td>
+		<td>subject_id</td>
+		<td>Valeur reprise telle quelle (lien avec PERSON)</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>visit_concept_id</td>
+		<td>edregtime</td>
+		<td>Si edregtime est rempli (passage aux urgences) → 262 (Emergency Room and Inpatient Visit), sinon → 9201 (Inpatient Visit)</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>visit_start_date</td>
+		<td>admittime</td>
+		<td>Partie date de admittime</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>visit_start_datetime</td>
+		<td>admittime</td>
+		<td>Valeur reprise telle quelle</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>visit_end_date</td>
+		<td>dischtime</td>
+		<td>Partie date de dischtime</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>visit_end_datetime</td>
+		<td>dischtime</td>
+		<td>Valeur reprise telle quelle</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>visit_type_concept_id</td>
+		<td></td>
+		<td></td>
+		<td>32817 (EHR)</td>
+	</tr>
+	<tr>
+		<td>provider_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>care_site_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>visit_source_value</td>
+		<td>hadm_id</td>
+		<td>Valeur reprise telle quelle, pour garder l'identifiant MIMIC</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>visit_source_concept_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>admitted_from_concept_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>admitted_from_source_value</td>
+		<td>admission_location</td>
+		<td>Valeur reprise telle quelle</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>discharged_to_concept_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>discharged_to_source_value</td>
+		<td>discharge_location</td>
+		<td>Valeur reprise telle quelle</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>preceding_visit_occurrence_id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+</table>
+

@@ -1,0 +1,7 @@
+route_source,concept_id,concept_name,commentaire
+IV,4171047,Intravenous,à vérifier dans Athena
+IV DRIP,4171047,Intravenous,à vérifier dans Athena
+IV BOLUS,4171047,Intravenous,à vérifier dans Athena
+PO,4132161,Oral,à vérifier dans Athena
+PO/NG,4132161,Oral,à vérifier dans Athena
+ORAL,4132161,Oral,à vérifier dans Athena
